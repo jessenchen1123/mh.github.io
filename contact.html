@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我 | Jessen Chen</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <script>document.write(`<nav class="nav-bar"><a href="index.html" class="logo">Jessen <span>Chen</span></a><button class="menu-toggle"><span></span><span></span><span></span></button><ul class="nav-links"><li><a href="index.html">首页</a></li><li><a href="about.html">关于我</a></li><li class="dropdown"><a href="works/index.html">作品集 ▾</a><div class="dropdown-content"><a href="works/index.html">全部作品</a><a href="works/portrait.html">人像摄影</a><a href="works/landscape.html">风光摄影</a><a href="works/street.html">街拍摄影</a></div></li><li class="dropdown"><a href="blog/index.html">博客 ▾</a><div class="dropdown-content"><a href="blog/index.html">所有文章</a><a href="blog/post1.html">摄影技巧</a><a href="blog/post2.html">器材分享</a></div></li><li><a href="contact.html">联系我</a></li></ul></nav>`);</script>
+  </header>
+  <main>
+    <div class="page-header">
+      <h1>联系我</h1>
+      <p>Let's create something beautiful together</p>
+      <div class="breadcrumb"><a href="index.html">首页</a> / 联系我</div>
+    </div>
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>联系方式</h3>
+          <div class="item">
+            <div class="icon">📧</div>
+            <div><div class="label">邮箱</div><div class="value">jessenchen@example.com</div></div>
+          </div>
+          <div class="item">
+            <div class="icon">📱</div>
+            <div><div class="label">微信</div><div class="value">Jessen_Photo</div></div>
+          </div>
+          <div class="item">
+            <div class="icon">📷</div>
+            <div><div class="label">Instagram</div><div class="value">@jessenchen.photo</div></div>
+          </div>
+          <div class="item">
+            <div class="icon">📍</div>
+            <div><div class="label">所在地</div><div class="value">中国 · 上海</div></div>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin-bottom:20px;font-family:Georgia,serif;">发送消息</h3>
+          <form class="contact-form" onsubmit="alert('📨 消息已发送！（这里是演示页面）'); return false;">
+            <input type="text" placeholder="你的名字" required>
+            <input type="email" placeholder="你的邮箱" required>
+            <input type="text" placeholder="主题">
+            <textarea placeholder="你想对我说什么..." required></textarea>
+            <button type="submit" class="btn" style="width:100%;">发送消息 ✉️</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="social"><a href="#">📷 Instagram</a><a href="#">📱 微信</a><a href="#">📧 邮件</a></div>
+    <p>© 2025 Jessen Chen Photography</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

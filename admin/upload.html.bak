@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>图床管理 | Jessen Chen</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <script>document.write(`<nav class="nav-bar"><a href="../index.html" class="logo">Jessen <span>Chen</span></a><button class="menu-toggle"><span></span><span></span><span></span></button><ul class="nav-links"><li><a href="../index.html">首页</a></li><li><a href="../about.html">关于我</a></li><li class="dropdown"><a href="../works/index.html">作品集 ▾</a><div class="dropdown-content"><a href="../works/index.html">全部作品</a><a href="../works/portrait.html">人像摄影</a><a href="../works/landscape.html">风光摄影</a><a href="../works/street.html">街拍摄影</a></div></li><li class="dropdown"><a href="../blog/index.html">博客 ▾</a><div class="dropdown-content"><a href="../blog/index.html">所有文章</a><a href="../blog/post1.html">摄影技巧</a><a href="../blog/post2.html">器材分享</a></div></li><li><a href="upload.html">图床管理</a></li><li><a href="../contact.html">联系我</a></li></ul></nav>`);</script>
+  </header>
+  <main>
+    <div class="page-header">
+      <h1>🖼️ 图床管理</h1>
+      <p>上传、管理你的摄影作品，一键复制图片链接</p>
+      <div class="breadcrumb"><a href="../index.html">首页</a> / 图床管理</div>
+    </div>
+    <div class="container">
+      <div class="upload-area" id="uploadArea">
+        <span class="icon">📁</span>
+        <p>点击或拖拽图片到此处上传</p>
+        <p style="font-size:12px; color:#bbb; margin-top:8px;">支持 JPG / PNG / WebP 格式</p>
+        <input type="file" id="fileInput" accept="image/*" multiple style="display:none;">
+        <button class="btn" onclick="document.getElementById('fileInput').click()">选择图片</button>
+      </div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:32px;">
+        <h3 style="font-family:Georgia,serif;">已上传图片</h3>
+        <button class="btn btn-outline" style="padding:8px 20px; font-size:13px;" onclick="localStorage.removeItem('myImages'); location.reload();">🗑️ 清空所有</button>
+      </div>
+      <div class="image-list" id="imageList">
+        <div style="grid-column:1/-1; text-align:center; padding:40px; color:#999;">
+          <p>还没有上传图片，点击上方区域开始上传 📸</p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="social"><a href="#">📷 Instagram</a><a href="#">📱 微信</a><a href="#">📧 邮件</a></div>
+    <p>© 2025 Jessen Chen Photography</p>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
